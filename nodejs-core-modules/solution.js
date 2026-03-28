@@ -16,7 +16,7 @@ function encryptPassword(password) {
 }
 
 // Task 2.5
-function decryptPassword(encryptedPassword, masterKey) {
+function decryptPassword(encryptedPassword) {
   return decrypt(encryptedPassword, masterKey);
 }
 
@@ -46,7 +46,7 @@ function retrievePassword(siteName) {
     console.log(`No password found for site: ${siteName}`);
     return;
   }
-  const decryptedPassword = decryptPassword(encryptedPassword, masterKey);
+  const decryptedPassword = decryptPassword(encryptedPassword);
   console.log(`Password for ${siteName}: ${decryptedPassword}`);
 }
 

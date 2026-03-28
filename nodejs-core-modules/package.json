@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-core-modules",
+  "version": "1.0.0",
+  "description": "In this exercise, you'll build a command line interface (CLI) tool in Node.js that generates a secure password, encrypts it, and stores it in a file. You’ll also be able to retrieve stored passwords by decrypting them using a master key. The application will gradually introduce core Node.js modules that are useful in real-world applications.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
