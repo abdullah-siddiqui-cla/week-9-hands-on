@@ -1,0 +1,5 @@
+[
+  { "title": "The Left Hand of Darkness", "author": "Ursula K. Le Guin", "read": true },
+  { "title": "Dune", "author": "Frank Herbert", "read": false },
+  { "title": "Kindred", "author": "Octavia E. Butler", "read": false }
+]
